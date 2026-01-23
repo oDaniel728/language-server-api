@@ -9,6 +9,8 @@
         "**/.DS_Store": true,
         "**/Thumbs.db": true,
         "__pycache__": true,
-    }
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python-envs.pythonProjects": []
 
 }

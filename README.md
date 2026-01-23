@@ -221,4 +221,4 @@ Se você entende esse código, você já está no nível de **engine tooling / s
 ---
 ## Veja mais
 
-- [Contrubuir](md/contributing.md)
+- [Contrubuir](contributing.md)
