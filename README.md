@@ -21,6 +21,15 @@ Ideal para:
 
 ---
 
+## Instalação
+
+Para poder usar, basta instalar com o pip:
+```bash
+pip install CrossLangAPI
+```
+
+---
+
 ## Conceito
 
 O `LanguageServer` permite que você:

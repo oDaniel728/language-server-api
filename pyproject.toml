@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CrossLangAPI"
+version = "0.1.0"
+description = "API para comunicação cross-language"
+readme = "../README.md"
+requires-python = ">=3.11"
+license = { file = "../LICENSE" }
+authors = [
+  { name = "Daniel Menezes", email = "danielmenezes0822@gmail.com" }
+]
+
+dependencies = [
+  "fastapi",
+  "uvicorn"
+]
+
+[project.urls]
+Repository = "https://github.com/oDaniel728/language-server-api"
